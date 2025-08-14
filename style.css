@@ -1,0 +1,243 @@
+/*--------------------------------------------------------------
+FoodMart - website 
+--------------------------------------------------------------*/
+
+/* 1. VARIABLES */
+:root {
+  /* Colors */
+  --accent-color: #FFC43F;
+  --dark-color: #222222;
+  --light-dark-color: #727272;
+  --light-color: #fff;
+  --grey-color: #dbdbdb;
+  --light-grey-color: #fafafa;
+  --primary-color: #6995B1;
+  --light-primary-color: #eef1f3;
+
+  /* Fonts */
+  --body-font: "Open Sans", sans-serif;
+  --heading-font: "Nunito", sans-serif;
+
+  /* Bootstrap overrides */
+  --bs-link-color: #333;
+  --bs-link-hover-color: #333;
+  --bs-body-font-family: var(--body-font);
+  --bs-body-color: #747474;
+  --bs-primary: #FFC43F;
+  --bs-border-color: #F7F7F7;
+}
+
+/* 2. GENERAL STYLES */
+body {
+  font-family: var(--body-font);
+  color: var(--bs-body-color);
+  letter-spacing: 0.03em;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  color: var(--dark-color);
+  font-weight: 700;
+}
+
+.container, .container-fluid {
+  max-width: 1600px;
+}
+
+/* 3. HEADER STYLES */
+header {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo img {
+  height: 40px;
+}
+
+/* Search bar */
+.search-container {
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+  border-radius: 50px;
+  padding: 8px 15px;
+  height: 44px;
+}
+
+.search-container select {
+  border: none;
+  background: transparent;
+  padding-right: 10px;
+  margin-right: 10px;
+  border-right: 1px solid #dee2e6;
+  width: 150px;
+}
+
+.search-container input {
+  border: none;
+  background: transparent;
+  flex-grow: 1;
+  padding: 0 10px;
+  outline: none;
+}
+
+/* Navigation */
+.main-nav {
+  background: #fff;
+  border-top: 1px solid #eee;
+}
+
+.nav-link {
+  color: var(--dark-color);
+  font-weight: 600;
+}
+
+/* 4. HERO SECTION */
+.hero-section {
+  background: #dbeffc;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  padding: 2rem;
+}
+
+/* 5. PRODUCT CARDS */
+.product-card {
+  background: #fff;
+  border: 1px solid #fbfbfb;
+  box-shadow: 0 5px 22px rgba(0,0,0,0.04);
+  border-radius: 16px;
+  padding: 16px;
+  transition: box-shadow 0.3s ease-out;
+  margin-bottom: 30px;
+}
+
+.product-card:hover {
+  box-shadow: 0 21px 44px rgba(0,0,0,0.08);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+/* 6. CATEGORY ITEMS */
+.category-item {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.category-item img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* 7. BUTTONS */
+.btn-primary {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #f7a422;
+  border-color: #f7a422;
+}
+
+.btn-outline-dark {
+  border-color: #333;
+  color: #333;
+}
+
+.btn-outline-dark:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+/* 8. CART TABLE */
+.cart-table {
+  width: 100%;
+}
+
+.cart-table img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* 9. RESPONSIVE ADJUSTMENTS */
+@media (max-width: 992px) {
+  .d-lg-block {
+    display: block !important;
+  }
+  
+  .d-lg-none {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: auto !important;
+  }
+  
+  .product-card {
+    margin-bottom: 20px;
+  }
+}
+
+/* 10. UTILITY CLASSES */
+.muted {
+  color: #6c757d;
+}
+
+.fw-bold {
+  font-weight: 700;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Section spacing */
+.py-5 {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.py-4 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.bg-white {
+  background-color: #fff;
+}
+
+/* 11. FOOTER */
+footer {
+  background-color: var(--dark-color);
+  color: #fff;
+  padding: 3rem 0;
+}
+
+footer a {
+  color: #adb5bd;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+footer .muted {
+  color: #6c757d;
+}

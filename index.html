@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FoodMart website</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="py-3 shadow-sm">
+  <div class="container-fluid d-flex align-items-center justify-content-between">
+    <div class="d-flex align-items-center gap-3">
+      <a href="#home" class="logo"><img src="https://tse1.mm.bing.net/th/id/OIP.nKUy3ZasruQnoouc_k6X5gHaB7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="FoodMart logo" style="height:40px;"></a>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <!-- desktop search -->
+      <div class="d-none d-lg-block" style="width: 600px;">
+        <div style="display: flex; align-items: center; background: #f8f9fa; border-radius: 50px; padding: 8px 15px; height: 44px;">
+          <select aria-label="categories" style="border: none; background: transparent; padding-right: 10px; margin-right: 10px; border-right: 1px solid #dee2e6; width: 150px;">
+            <option>All Categories</option>
+            <option>Groceries</option>
+            <option>Drinks</option>
+            <option>Chocolates</option>
+            <option>Snacks</option>
+            <option>Dairy</option>
+          </select>
+          <input 
+            type="search" 
+            aria-label="Search" 
+            placeholder="Search for more than 20,000 products" 
+            style="border: none; background: transparent; flex-grow: 1; padding: 0 10px; outline: none;">
+          <button type="submit" style="background: none; border: none; cursor: pointer; padding: 0 5px;">
+            <img src="https://cdn-icons-png.flaticon.com/512/149/149852.png" alt="Search" style="width:20px;height:20px;">
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex align-items-center gap-2">
+      <div class="d-none d-xl-block text-end me-2">
+        <div class="muted small">For Support?</div>
+        <div class="fw-bold">+91-630 159 1387</div>
+      </div>
+
+      <a href="#product" class="icon-btn d-inline-block me-1" title="Account"><img src="https://cdn-icons-png.flaticon.com/512/1077/1077114.png" alt="Account" style="width:24px;height:24px;"></a>
+      <a href="#shop" class="icon-btn d-inline-block me-1" title="Wishlist"><img src="https://cdn-icons-png.flaticon.com/512/1077/1077086.png" alt="Wishlist" style="width:24px;height:24px;"></a>
+
+      <!-- hamburger: toggles mobile nav via checkbox -->
+      <label for="nav-toggle" class="d-lg-none mb-0" style="cursor:pointer;">
+        <img src="https://cdn-icons-png.flaticon.com/512/2976/2976215.png" alt="Menu" style="width:24px;height:24px;">
+      </label>
+    </div>
+  </div>
+
+
+<nav class="main-nav container-fluid px-3 py-2">
+  <div class="d-flex align-items-center gap-3 w-100 flex-wrap">
+    <select class="form-select border-0" style="width:auto;">
+      <option>Shop by Departments</option>
+      <option>Groceries</option>
+      <option>Drinks</option>
+    </select>
+
+    <a class="nav-link" href="#home">Home</a>
+    <a class="nav-link" href="#shop">Shop</a>
+    <a class="nav-link" href="#product">Product</a>
+    
+    <div class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Pages
+      </a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#bestselling products">Best Selling Products</a></li>
+        <li><a class="dropdown-item" href="#shop">Shop</a></li>
+        <li><a class="dropdown-item" href="#product">Single Product</a></li>
+        <li><a class="dropdown-item" href="#cart">Cart</a></li>
+        <li><a class="dropdown-item" href="#checkout">Checkout</a></li>
+        <li><a class="dropdown-item" href="#blog">Blog</a></li>
+      </ul>
+    </div>
+    
+    <a class="nav-link" href="#cart">Cart</a>
+    <a class="nav-link" href="#blog">Blog</a>
+
+    <div class="ms-auto d-none d-lg-block text-end">
+      <div class="muted small">Your Cart</div>
+      <div class="fw-bold">$1290.00</div>
+    </div>
+  </div>
+  </nav>
+</header>
+
+<!-- HOME (hero + featured) -->
+<section id="home" class="py-5">
+<div class="container">
+  <div class="row g-3 align-items-stretch">
+    <div class="col-lg-8">
+      <div style="background:#dbeffc;padding:2rem;border-radius:.75rem;height:100%;position:relative;overflow:hidden;">
+        <div class="row h-100">
+          <div class="col-md-6 d-flex flex-column">
+            <div class="muted text-uppercase small mb-2">100% natural</div>
+            <h1 class="mb-3">Fresh Smoothie & Summer Juice</h1>
+            <p class="muted mb-3">Fresh fruits and organic ingredients — delivered to your door. Explore seasonal offers and exclusive bundles.</p>
+            <a class="btn btn-outline-dark mt-auto align-self-start" href="#shop" style="z-index:2;">Shop Now</a>
+          </div>
+          <div class="col-md-6 d-flex align-items-center">
+            <img src="https://img.freepik.com/premium-photo/mango-rum-collins-alcoholic-cocktail-with-rum-syrup-ginger-beer-lemon-juice-ice_972290-63844.jpg" 
+            alt="Fruits" 
+            style="width:100%;height:auto;max-height:300px;object-fit:cover;border-radius:8px;z-index:1;">
+          </div>
+        </div>
+        <div style="position:absolute;top:0;right:0;width:40%;height:100%;background:linear-gradient(to left, #dbeffc, transparent);z-index:0;"></div>
+      </div>
+    </div>
+
+      <div class="col-lg-4">
+        <div style="background:#f1fff5;padding:1.5rem;border-radius:.75rem;height:100%;">
+          <h5 class="mb-1">Fruits & Vegetables</h5>
+          <p class="muted mb-2">20% off this week</p>
+          <img src="https://d1qafhxayjy1dy.cloudfront.net/uploads/2023/09/07171037/Retailers-2-scaled.jpg" alt="Fruits" style="width:100%;height:200px;object-fit:cover;border-radius:8px;">
+        </div>
+      </div>
+    </div>
+    <div class="row g-3">
+  <!-- Card 1 - Fruits & Vegetables -->
+  <div class="col-lg-4">
+    <div style="background:#f1fff5;padding:1.5rem;border-radius:.75rem;height:100%;transition:transform 0.3s ease;">
+      <h5 class="mb-1">Fresh Fruits</h5>
+      <p class="muted mb-2">20% off this week</p>
+      <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+           alt="Fresh fruits assortment" 
+           style="width:100%;height:200px;object-fit:cover;border-radius:8px;">
+      <a href="#fruits" class="btn btn-success mt-3 w-100">Shop Now</a>
+    </div>
+  </div>
+
+  <!-- Card 2 - Summer Juices -->
+  <div class="col-lg-4">
+    <div style="background:#fff5f5;padding:1.5rem;border-radius:.75rem;height:100%;transition:transform 0.3s ease;">
+      <h5 class="mb-1">Summer Juices</h5>
+      <p class="muted mb-2">Buy 1 Get 1 Free</p>
+      <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+           alt="Refreshing summer juices" 
+           style="width:100%;height:200px;object-fit:cover;border-radius:8px;">
+      <a href="#juices" class="btn btn-danger mt-3 w-100">Shop Now</a>
+    </div>
+  </div>
+
+  <!-- Card 3 - Organic Smoothies -->
+  <div class="col-lg-4">
+    <div style="background:#f5f5ff;padding:1.5rem;border-radius:.75rem;height:100%;transition:transform 0.3s ease;">
+      <h5 class="mb-1">Organic Smoothies</h5>
+      <p class="muted mb-2">15% off for Members</p>
+      <img src="https://images.unsplash.com/photo-1546173159-315724a31696?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+           alt="Healthy smoothies" 
+           style="width:100%;height:200px;object-fit:cover;border-radius:8px;">
+      <a href="#smoothies" class="btn btn-primary mt-3 w-100">Shop Now</a>
+    </div>
+  </div>
+</div>
+
+    <!-- Categories row -->
+    <div class="row mt-4 g-3">
+      <div class="col-6 col-md-4 col-lg-2 text-center category-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/2329/2329865.png" alt="Fruits & Veges" style="width:48px;height:48px;object-fit:contain;" class="mb-2">
+        <div>Fruits & Veges</div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 text-center category-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="Breads & Sweets" style="width:48px;height:48px;object-fit:contain;" class="mb-2">
+        <div>Breads & Sweets</div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 text-center category-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/2664/2664148.png" alt="Dairy & Eggs" style="width:48px;height:48px;object-fit:contain;" class="mb-2">
+        <div>Dairy & Eggs</div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 text-center category-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046786.png" alt="Meat & Seafood" style="width:48px;height:48px;object-fit:contain;" class="mb-2">
+        <div>Meat & Seafood</div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 text-center category-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/3058/3058993.png" alt="Beverages" style="width:48px;height:48px;object-fit:contain;" class="mb-2">
+        <div>Beverages</div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2 text-center category-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/2553/2553610.png" alt="Snacks" style="width:48px;height:48px;object-fit:contain;" class="mb-2">
+        <div>Snacks</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEST SELLING -->
+<section id="best-selling" class="py-4 bg-white">
+  <div class="container">
+    <h3 class="section-title">Best Selling Products</h3>
+    <div class="row g-4">
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.a4Ds1teswKLaZRiC8nmz3wHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tomatoes" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Tomatoes</div>
+          <div class="muted">1 Unit</div>
+          <div class="badge-sale mt-1 mb-2">$15.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://www.vegrecipesofindia.com/wp-content/uploads/2014/01/tomato-ketchup.jpg" alt="Tomato Ketchup" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Tomato Ketchup</div>
+          <div class="muted">500 ml</div>
+          <div class="price">$8.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Bananas" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Bananas</div>
+          <div class="muted">1 Unit</div>
+          <div class="price">$18.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#product" class="btn btn-outline-dark w-100">View</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1587486913049-53fc88980cfc?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Eggs" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Eggs (12 pcs)</div>
+          <div class="muted">12 Pieces</div>
+          <div class="price">$8.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEW ARRIVALS -->
+<section id="new-arrivals" class="py-4">
+  <div class="container">
+    <h3 class="section-title">New Arrived Products</h3>
+    <div class="row g-4">
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images6.alphacoders.com/368/368747.jpg" alt="Grapes" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Fresh Grapes</div>
+          <div class="muted">500 g</div>
+          <div class="price">$14.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://th.bing.com/th/id/R.bbef93ff119025fa8903dd2cca402847?rik=2qCRIAYSBjFXCA&riu=http%3a%2f%2f4.bp.blogspot.com%2f-4m4hUriOnuw%2fUrlHyiQUALI%2fAAAAAAAAAKw%2flzgkzSaRJEE%2fs1600%2fWatermelon.jpg&ehk=EJsogNVoIBsyY49yRhaew2EjuQxD2RHDMX7D9FiW12s%3d&risl=&pid=ImgRaw&r=0" alt="Watermelon" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Watermelon</div>
+          <div class="muted">1 Pc</div>
+          <div class="price">$9.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.zuaTsEk9-Ip5PlKYY_AY1wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Butter" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Creamy Butter</div>
+          <div class="muted">250 g</div>
+          <div class="price">$6.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://cdn.britannica.com/84/188484-050-F27B0049/lemons-tree.jpg" alt="Lemon" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Lemon</div>
+          <div class="muted">500 g</div>
+          <div class="price">$5.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MOST POPULAR -->
+<section id="most-popular" class="py-4 bg-white">
+  <div class="container">
+    <h3 class="section-title">Most Popular Products</h3>
+    <div class="row g-4">
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.FshgJX6HlQLUylBgG_5zpQHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Chicken" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Chicken Breast</div>
+          <div class="muted">1 Kg</div>
+          <div class="price">$22.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Pasta" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Italian Pasta</div>
+          <div class="muted">500 g</div>
+          <div class="price">$7.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://th.bing.com/th/id/OIP.ne2hEjFnEQKR6Yfc_vwejwHaFF?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Cheese" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Cheddar Cheese</div>
+          <div class="muted">200 g</div>
+          <div class="price">$8.50</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Tea" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Green Tea</div>
+          <div class="muted">100 g</div>
+          <div class="price">$4.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a href="#cart" class="btn btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JUST ARRIVED -->
+<section id="just-arrived" class="py-4">
+  <div class="container">
+    <h3 class="section-title">Just Arrived Products</h3>
+    <div class="row g-4">
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Mango" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Fresh Mango</div>
+          <div class="muted">1 Kg</div>
+          <div class="price">$16.00</div>
+          <input type="number" class="form-control mt-2 mb-2">
+          <a class="btn btn-primary w-100" href="#cart">Add to Cart</a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://cdn.britannica.com/86/197886-050-014D8A12/bowl-yogurt.jpg" alt="Yogurt" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Natural Yogurt</div>
+          <div class="muted">500 g</div>
+          <div class="price">$6.50</div>
+          <input type="number" class="form-control mt-2 mb-2">
+          <a class="btn btn-primary w-100" href="#cart">Add to Cart</a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Honey" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Pure Honey</div>
+          <div class="muted">250 g</div>
+          <div class="price">$9.00</div>
+          <input type="number" class="form-control mt-2 mb-2">
+          <a class="btn btn-primary w-100" href="#cart">Add to Cart</a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.HrH2TTmMkcQgVlEDpIBNUAHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pepper" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Black Pepper</div>
+          <div class="muted">100 g</div>
+          <div class="price">$3.50</div>
+          <input type="number" class="form-control mt-2 mb-2">
+          <a class="btn btn-primary w-100" href="#cart">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP (grouped by category) -->
+<section id="shop" class="py-5 bg-white">
+  <div class="container">
+    <h2 class="section-title">Shop — Browse by Category</h2>
+
+    <!-- Fruits & Vegetables -->
+    <h4 class="mb-3">Fruits & Vegetables</h4>
+    <div class="row g-4 mb-4">
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Bananas" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Bananas</div>
+          <div class="muted">1 Unit</div>
+          <div class="price">$18.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.a4Ds1teswKLaZRiC8nmz3wHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tomatoes" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Tomatoes</div>
+          <div class="muted">1 Unit</div>
+          <div class="price">$15.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images6.alphacoders.com/368/368747.jpg" alt="Grapes" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Fresh Grapes</div>
+          <div class="muted">500 g</div>
+          <div class="price">$14.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://th.bing.com/th/id/R.bbef93ff119025fa8903dd2cca402847?rik=2qCRIAYSBjFXCA&riu=http%3a%2f%2f4.bp.blogspot.com%2f-4m4hUriOnuw%2fUrlHyiQUALI%2fAAAAAAAAAKw%2flzgkzSaRJEE%2fs1600%2fWatermelon.jpg&ehk=EJsogNVoIBsyY49yRhaew2EjuQxD2RHDMX7D9FiW12s%3d&risl=&pid=ImgRaw&r=0" alt="Watermelon" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Watermelon</div>
+          <div class="muted">1 Pc</div>
+          <div class="price">$9.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dairy & Eggs -->
+    <h4 class="mb-3">Dairy & Eggs</h4>
+    <div class="row g-4 mb-4">
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Milk" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Milk</div>
+          <div class="muted">1 Litre</div>
+          <div class="price">$10.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1" value="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.zuaTsEk9-Ip5PlKYY_AY1wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Butter" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Creamy Butter</div>
+          <div class="muted">250 g</div>
+          <div class="price">$6.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://th.bing.com/th/id/OIP.ne2hEjFnEQKR6Yfc_vwejwHaFF?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Cheese" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Cheddar Cheese</div>
+          <div class="muted">200 g</div>
+          <div class="price">$8.50</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://cdn.britannica.com/86/197886-050-014D8A12/bowl-yogurt.jpg" alt="Yogurt" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Natural Yogurt</div>
+          <div class="muted">500 g</div>
+          <div class="price">$6.50</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Breads & Sweets -->
+    <h4 class="mb-3">Breads & Sweets</h4>
+    <div class="row g-4 mb-4">
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://www.tasteofhome.com/wp-content/uploads/2018/01/Basic-Homemade-Bread_EXPS_TOHcom20_32480_C01_26_2b.jpg" alt="Bread" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Bread</div>
+          <div class="muted">500 g</div>
+          <div class="price">$5.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Biscuits" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Biscuits</div>
+          <div class="muted">Pack</div>
+          <div class="price">$12.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Beverages -->
+    <h4 class="mb-3">Beverages</h4>
+    <div class="row g-4 mb-4">
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://tse1.explicit.bing.net/th/id/OIP.U1lmrpOGhOnVP_zpyprrPgAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Orange Juice" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Orange Juice</div>
+          <div class="muted">1 Litre</div>
+          <div class="price">$12.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Tea" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Green Tea</div>
+          <div class="muted">100 g</div>
+          <div class="price">$4.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Condiments & Pantry -->
+    <h4 class="mb-3">Condiments & Pantry</h4>
+    <div class="row g-4 mb-4">
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Honey" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Pure Honey</div>
+          <div class="muted">250 g</div>
+          <div class="price">$9.00</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.HrH2TTmMkcQgVlEDpIBNUAHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pepper" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="mt-2 fw-bold">Black Pepper</div>
+          <div class="muted">100 g</div>
+          <div class="price">$3.50</div>
+          <input type="number" class="form-control mt-2 mb-2" min="1">
+          <a class="btn btn-outline-dark w-100" href="#product">View</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT (single product detail example) -->
+<section id="product" class="py-5">
+  <div class="container">
+    <a href="#shop" class="text-decoration-none muted mb-3 d-inline-block">&larr; Back to Shop</a>
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="product-gallery">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Bananas" style="width:100%;height:auto;max-height:400px;object-fit:contain;border-radius:8px;">
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <h2 class="fw-bold">Bananas</h2>
+        <div class="muted mb-2">Category: Fruits & Vegetables</div>
+        <div class="h3 text-dark mb-3">$18.00</div>
+        <p class="muted">Fresh, ripe bananas — great for smoothies, baking, and snacking.</p>
+
+        <div class="row g-2 align-items-center mb-3">
+          <div class="col-auto"><label class="form-label mb-0">Quantity</label></div>
+          <div class="col-auto" style="width:120px;">
+            <input type="number" class="form-control" min="1" value="1" />
+          </div>
+          <div class="col-auto">
+            <a href="#cart" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+
+        <hr>
+
+        <h6 class="mb-2">Product Details</h6>
+        <ul class="muted">
+          <li>Origin: Local farms</li>
+          <li>Weight: Approx 1 unit</li>
+          <li>Storage: Keep at room temperature</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CART (static) -->
+<section id="cart" class="py-5 bg-white">
+  <div class="container">
+    <h2 class="section-title">Your Cart</h2>
+
+    <div class="table-responsive">
+      <table class="table cart-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th class="text-center">Unit Price</th>
+            <th class="text-center">Quantity</th>
+            <th class="text-end">Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="d-flex gap-3 align-items-center">
+                <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Bananas" style="width:72px;height:72px;object-fit:cover;border-radius:4px;">
+                <div>
+                  <div class="fw-bold">Bananas</div>
+                  <div class="muted small">1 Unit</div>
+                </div>
+              </div>
+            </td>
+            <td class="text-center">$18.00</td>
+            <td class="text-center">
+              <input type="number" class="form-control" min="1" value="2" style="width:70px;margin:0 auto;">
+            </td>
+            <td class="text-end">$36.00</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="d-flex gap-3 align-items-center">
+                <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Mango" style="width:72px;height:72px;object-fit:cover;border-radius:4px;">
+                <div>
+                  <div class="fw-bold">Fresh Mango</div>
+                  <div class="muted small">1 Kg</div>
+                </div>
+              </div>
+            </td>
+            <td class="text-center">$16.00</td>
+            <td class="text-center">
+              <input type="number" class="form-control" min="1" value="1" style="width:70px;margin:0 auto;">
+            </td>
+            <td class="text-end">$16.00</td>
+          </tr>
+          <tr>
+            <td>
+              <div class="d-flex gap-3 align-items-center">
+                <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Honey" style="width:72px;height:72px;object-fit:cover;border-radius:4px;">
+                <div>
+                  <div class="fw-bold">Pure Honey</div>
+                  <div class="muted small">250 g</div>
+                </div>
+              </div>
+            </td>
+            <td class="text-center">$9.00</td>
+            <td class="text-center">
+              <input type="number" class="form-control" min="1" value="1" style="width:70px;margin:0 auto;">
+            </td>
+            <td class="text-end">$9.00</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3" class="text-end fw-bold">Subtotal</td>
+            <td class="text-end">$61.00</td>
+          </tr>
+          <tr>
+            <td colspan="3" class="text-end fw-bold">Shipping</td>
+            <td class="text-end">$5.00</td>
+          </tr>
+          <tr>
+            <td colspan="3" class="text-end fw-bold">Total</td>
+            <td class="text-end">$66.00</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div class="d-flex justify-content-between mt-4">
+      <a href="#shop" class="btn btn-outline-dark">Continue Shopping</a>
+      <a href="#checkout" class="btn btn-primary">Proceed to Checkout</a>
+    </div>
+  </div>
+</section>
+
+<!-- CHECKOUT (static) -->
+<section id="checkout" class="py-5">
+  <div class="container">
+    <h2 class="section-title">Checkout</h2>
+    
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="card mb-4">
+          <div class="card-body">
+            <h5 class="card-title">Shipping Information</h5>
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">First Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Last Name</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Address</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">City</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Postal Code</label>
+                  <input type="text" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Phone</label>
+                  <input type="tel" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control" required>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Payment Method</h5>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" name="payment" id="credit-card" checked>
+              <label class="form-check-label" for="credit-card">
+                Credit/Debit Card
+              </label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" name="payment" id="paypal">
+              <label class="form-check-label" for="paypal">
+                PayPal
+              </label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="payment" id="cod">
+              <label class="form-check-label" for="cod">
+                Cash on Delivery
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Order Summary</h5>
+            <div class="d-flex justify-content-between mb-2">
+              <span>Subtotal</span>
+              <span>$61.00</span>
+            </div>
+            <div class="d-flex justify-content-between mb-2">
+              <span>Shipping</span>
+              <span>$5.00</span>
+            </div>
+            <hr>
+            <div class="d-flex justify-content-between fw-bold mb-3">
+              <span>Total</span>
+              <span>$66.00</span>
+            </div>
+            <a href="#thankyou" class="btn btn-primary w-100">Place Order</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THANK YOU (static) -->
+<section id="thankyou" class="py-5 bg-white text-center">
+  <div class="container">
+    <div class="py-5">
+      <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="Success" style="width:80px;height:80px;object-fit:contain;" class="mb-3">
+      <h2 class="mb-3">Thank You for Your Order!</h2>
+      <p class="muted mb-4">Your order has been placed and will be processed shortly.</p>
+      <a href="#shop" class="btn btn-primary">Continue Shopping</a>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG (static) -->
+<section id="blog" class="py-5">
+  <div class="container">
+    <h2 class="section-title">Latest Blog Posts</h2>
+    
+    <div class="row g-4">
+      <!-- Blog Post 1 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Healthy Eating" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="card-body">
+            <h5 class="card-title">5 Tips for Healthy Eating</h5>
+            <p class="card-text muted">Discover simple ways to improve your diet and feel better every day.</p>
+            <a href="#post1-content" class="btn btn-link ps-0" data-bs-toggle="collapse" role="button" aria-expanded="false" aria-controls="post1-content">Read More &rarr;</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Blog Post 2 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Organic Food" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="card-body">
+            <h5 class="card-title">Benefits of Organic Food</h5>
+            <p class="card-text muted">Learn why organic food might be worth the extra cost for your health.</p>
+            <a href="#post2-content" class="btn btn-link ps-0" data-bs-toggle="collapse" role="button" aria-expanded="false" aria-controls="post2-content">Read More &rarr;</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Blog Post 3 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Seasonal Recipes" style="width:100%;height:200px;object-fit:cover;border-radius:8px 8px 0 0;">
+          <div class="card-body">
+            <h5 class="card-title">Seasonal Recipes for Summer</h5>
+            <p class="card-text muted">Try these delicious recipes featuring fresh summer produce.</p>
+            <a href="#post3-content" class="btn btn-link ps-0" data-bs-toggle="collapse" role="button" aria-expanded="false" aria-controls="post3-content">Read More &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Expanded Content Sections -->
+    <div class="mt-4 accordion" id="blogAccordion">
+      <!-- Post 1 Content -->
+      <div class="accordion-item">
+        <div id="post1-content" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#blogAccordion">
+          <div class="card card-body">
+            <h3>5 Tips for Healthy Eating</h3>
+            <p class="text-muted">Posted on January 15, 2023</p>
+            <p>Eating healthy doesn't have to be complicated. Here are five simple tips to improve your diet:</p>
+            <ol>
+              <li><strong>Eat more fruits and vegetables:</strong> Aim for at least 5 servings per day.</li>
+              <li><strong>Choose whole grains:</strong> Opt for whole wheat, brown rice, and quinoa instead of refined grains.</li>
+              <li><strong>Limit processed foods:</strong> These often contain excess sugar, salt, and unhealthy fats.</li>
+              <li><strong>Stay hydrated:</strong> Drink plenty of water throughout the day.</li>
+              <li><strong>Practice portion control:</strong> Be mindful of serving sizes to avoid overeating.</li>
+            </ol>
+            <p>By incorporating these simple changes, you can significantly improve your overall health and wellbeing.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Post 2 Content -->
+      <div class="accordion-item">
+        <div id="post2-content" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#blogAccordion">
+          <div class="card card-body">
+            <h3>Benefits of Organic Food</h3>
+            <p class="text-muted">Posted on February 3, 2023</p>
+            <p>Organic foods are grown without synthetic pesticides, fertilizers, or GMOs. Here's why they might be worth the extra cost:</p>
+            <ul>
+              <li><strong>Fewer pesticides:</strong> Organic produce has lower pesticide residues than conventional produce.</li>
+              <li><strong>Better for the environment:</strong> Organic farming practices reduce pollution and conserve water.</li>
+              <li><strong>Higher nutrient content:</strong> Some studies show organic foods may have more antioxidants.</li>
+              <li><strong>No artificial additives:</strong> Organic foods prohibit artificial preservatives, colors, and flavors.</li>
+              <li><strong>Animal welfare:</strong> Organic meat and dairy come from animals given more space and access to outdoors.</li>
+            </ul>
+            <p>While organic foods may cost more, many find the benefits justify the price difference.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Post 3 Content -->
+      <div class="accordion-item">
+        <div id="post3-content" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#blogAccordion">
+          <div class="card card-body">
+            <h3>Seasonal Recipes for Summer</h3>
+            <p class="text-muted">Posted on June 10, 2023</p>
+            <p>Take advantage of summer's bounty with these fresh, seasonal recipes:</p>
+            
+            <h5 class="mt-3">1. Watermelon Feta Salad</h5>
+            <p><strong>Ingredients:</strong> Watermelon, feta cheese, fresh mint, olive oil, balsamic glaze</p>
+            <p><strong>Directions:</strong> Cube watermelon and feta. Toss with chopped mint, drizzle with olive oil and balsamic glaze.</p>
+            
+            <h5 class="mt-3">2. Grilled Corn with Chili Lime Butter</h5>
+            <p><strong>Ingredients:</strong> Fresh corn, butter, lime zest, chili powder, salt</p>
+            <p><strong>Directions:</strong> Grill corn until lightly charred. Mix softened butter with lime zest and chili powder. Spread on warm corn.</p>
+            
+            <h5 class="mt-3">3. Berry Yogurt Parfait</h5>
+            <p><strong>Ingredients:</strong> Mixed berries, Greek yogurt, granola, honey</p>
+            <p><strong>Directions:</strong> Layer yogurt, berries, and granola in a glass. Drizzle with honey before serving.</p>
+            
+            <p>These recipes highlight the best flavors of summer while being simple to prepare.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.nKUy3ZasruQnoouc_k6X5gHaB7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="FoodMart" style="height:40px;" class="mb-3">
+        <p class="muted">Fresh groceries delivered to your doorstep. Quality products at affordable prices.</p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#facebook"><img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="Facebook" style="width:24px;height:24px;"></a>
+          <a href="#twitter"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" style="width:24px;height:24px;"></a>
+          <a href="#instagram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" style="width:24px;height:24px;"></a>
+        </div>
+      </div>
+      
+      <div class="col-lg-2 col-md-4">
+        <h5 class="mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#home" class="text-decoration-none muted">Home</a></li>
+          <li class="mb-2"><a href="#shop" class="text-decoration-none muted">Shop</a></li>
+          <li class="mb-2"><a href="#about" class="text-decoration-none muted">About Us</a></li>
+          <li class="mb-2"><a href="#blog" class="text-decoration-none muted">Blog</a></li>
+          <li class="mb-2"><a href="#contact" class="text-decoration-none muted">Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="col-lg-3 col-md-4">
+        <h5 class="mb-3">Customer Service</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#faq" class="text-decoration-none muted">FAQ</a></li>
+          <li class="mb-2"><a href="#shipping" class="text-decoration-none muted">Shipping Policy</a></li>
+          <li class="mb-2"><a href="#returns" class="text-decoration-none muted">Return Policy</a></li>
+          <li class="mb-2"><a href="#privacy" class="text-decoration-none muted">Privacy Policy</a></li>
+          <li class="mb-2"><a href="#terms" class="text-decoration-none muted">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      
+      <div class="col-lg-3 col-md-4">
+        <h5 class="mb-3">Contact Us</h5>
+        <ul class="list-unstyled muted">
+          <li class="mb-2">123 Grocery Street, Foodville</li>
+          <li class="mb-2">+91-630 159 1387</li>
+          <li class="mb-2">support:vechanarendra3@gmail.com</li>
+          <li class="mb-2">Mon-Sat: 8AM-8PM</li>
+        </ul>
+      </div>
+    </div>
+    
+    <hr class="my-4">
+    
+  <div class="row align-items-center">
+  <div class="col-md-4 text-center text-md-start">
+    <p class="muted small mb-0">&copy; 2025 FoodMart. All rights reserved.</p>
+  </div>
+  
+  <div class="col-md-4 text-center">
+    <p class="muted small mb-0">Project done by V. Narendra Gupta on food mart 💟</p>
+  </div>
+  
+  <div class="col-md-4 text-center text-md-end">
+    <p class="muted small mb-0">Payment methods: 
+      <img src="https://cdn-icons-png.flaticon.com/512/196/196578.png" alt="Visa" style="width:24px;height:16px;object-fit:contain;" class="ms-1">
+      <img src="https://cdn-icons-png.flaticon.com/512/196/196561.png" alt="Mastercard" style="width:24px;height:16px;object-fit:contain;" class="ms-1">
+      <img src="https://cdn-icons-png.flaticon.com/512/825/825454.png" alt="PayPal" style="width:24px;height:16px;object-fit:contain;" class="ms-1">
+    </p>
+  </div>
+</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+</body>
+</html>
